@@ -1,0 +1,111 @@
+/* Base Button Styles */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+    margin: 5px;
+    outline: none;
+}
+
+/* Size Variants */
+.btn-small {
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-medium {
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+.btn-large {
+    padding: 15px 30px;
+    font-size: 20px;
+}
+
+/* Color Variants */
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: black;
+}
+
+.btn-info {
+    background-color: #17a2b8;
+    color: white;
+}
+
+/* Shape Variants */
+.btn-square {
+    border-radius: 0;
+}
+
+.btn-rounded {
+    border-radius: 8px;
+}
+
+.btn-pill {
+    border-radius: 50px;
+}
+
+/* State Styles */
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn:focus {
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Special Effects */
+.btn-gradient {
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    color: white;
+}
+
+.btn-shadow {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Additional Hover Effects for Special Buttons */
+.btn-gradient:hover {
+    background: linear-gradient(45deg, #ff5252, #45b7d1);
+}
+
+.btn-shadow:hover {
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}

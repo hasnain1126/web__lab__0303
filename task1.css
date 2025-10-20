@@ -1,0 +1,100 @@
+/* Basic Selectors */
+/* 1. Element selector */
+p {
+    color: blue;
+}
+
+/* 2. Class selector */
+.highlight {
+    background-color: yellow;
+}
+
+/* 3. ID selector */
+#main-title {
+    font-size: 2em;
+}
+
+/* 4. Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 5. Group selector */
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+}
+
+/* Attribute Selectors */
+/* 1. [attr] */
+input[type] {
+    border: 1px solid #ccc;
+}
+
+/* 2. [attr=value] */
+input[type="email"] {
+    background-color: lightgray;
+}
+
+/* 3. [attr^=value] */
+a[href^="https"] {
+    color: green;
+}
+
+/* Combinators */
+/* 1. Descendant combinator */
+section p {
+    font-weight: bold;
+}
+
+/* 2. Child combinator */
+ul > li {
+    list-style-type: square;
+}
+
+/* 3. Adjacent sibling combinator */
+h2 + p {
+    text-decoration: underline;
+}
+
+/* 4. General sibling combinator */
+h3 ~ p {
+    font-style: italic;
+}
+
+/* Pseudo-classes */
+/* 1. :hover */
+.nav-link:hover {
+    color: red;
+}
+
+/* 2. :first-child */
+li:first-child {
+    font-weight: bold;
+}
+
+/* 3. :nth-child */
+li:nth-child(2) {
+    color: orange;
+}
+
+/* 4. :focus */
+input:focus {
+    outline: 2px solid blue;
+}
+
+/* 5. :visited */
+a:visited {
+    color: purple;
+}
+
+/* Pseudo-elements */
+/* 1. ::before */
+.submit-btn::before {
+    content: "→ ";
+}
+
+/* 2. ::after */
+footer p::after {
+    content: " - All rights reserved.";
+}

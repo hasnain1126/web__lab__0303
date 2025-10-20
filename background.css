@@ -1,0 +1,126 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #555;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+div {
+    margin: 10px 0;
+    padding: 20px;
+    border: 1px solid #ccc;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Solid Color Backgrounds */
+.solid-bg {
+    height: 100px;
+}
+
+.red-bg {
+    background-color: red;
+}
+
+.blue-bg {
+    background-color: blue;
+}
+
+.green-bg {
+    background-color: green;
+}
+
+/* Image Backgrounds with Repeat Patterns */
+.image-bg {
+    height: 150px;
+    background-image: url('https://via.placeholder.com/50x50?text=BG');
+    background-size: 50px 50px;
+}
+
+.repeat {
+    background-repeat: repeat;
+}
+
+.no-repeat {
+    background-repeat: no-repeat;
+}
+
+.repeat-x {
+    background-repeat: repeat-x;
+}
+
+.repeat-y {
+    background-repeat: repeat-y;
+}
+
+/* Linear Gradients */
+.gradient-bg {
+    height: 100px;
+}
+
+.linear-horizontal {
+    background: linear-gradient(to right, red, yellow);
+}
+
+.linear-vertical {
+    background: linear-gradient(to bottom, blue, green);
+}
+
+.linear-diagonal {
+    background: linear-gradient(to bottom right, purple, orange);
+}
+
+/* Radial Gradients */
+.radial-center {
+    background: radial-gradient(circle, red, yellow, green);
+}
+
+.radial-ellipse {
+    background: radial-gradient(ellipse, blue, purple);
+}
+
+.radial-circle {
+    background: radial-gradient(circle at top, red, yellow, green);
+}
+
+/* Multiple Background Layers */
+.multi-bg {
+    height: 150px;
+    background:
+        url('https://via.placeholder.com/100x100?text=Layer1') no-repeat center,
+        url('https://via.placeholder.com/50x50?text=Layer2') repeat,
+        linear-gradient(to right, rgba(255,0,0,0.5), rgba(0,255,0,0.5));
+}
+
+/* Background Blend Modes */
+.blend-bg {
+    height: 150px;
+    background-image:
+        url('https://via.placeholder.com/200x200?text=Image'),
+        linear-gradient(to right, red, blue);
+    background-blend-mode: multiply;
+}
+
+.blend-bg.screen {
+    background-blend-mode: screen;
+}
+
+.blend-bg.overlay {
+    background-blend-mode: overlay;
+}
